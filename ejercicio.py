@@ -12,7 +12,7 @@ print(len(artistas))
 
 #---- Ejercicio 2 ----
 print("\n================================")
-juegos = ["Mortal Kombat","PES","Just Dance","Red Dead Redemption II","Far Cry 6"]
+juegos = ["Free Fire","Dream League","Clash Royale","Red Dead Redemption II","Far Cry 6"]
 precios = [150000,250000,100000,170000,110000]
 
 print(juegos[2],precios[2])
