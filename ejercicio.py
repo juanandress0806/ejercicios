@@ -27,7 +27,7 @@ print("valor de la compra:",subtotal)
 
 #---- Ejercicio 3 ----
 print("\n================================")
-equipos = ["Nacional","America","Once Caldas","Millonarios"]
+equipos = ["Real Madrid","Barcelona","Atletico de Madrid","Sevilla"]
 puntos = [12,9,3,0]
 print(equipos[0],puntos[0])
 
