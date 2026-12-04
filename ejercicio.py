@@ -1,11 +1,11 @@
 #---- Ejercicio 1 ----
 
-artistas = ["Romeo Santos","Anuel","Diomedez Diaz","kris R","Geezydee","Cosculluela"]
+artistas = ["Romeo Santos","Anuel","Diomedez Diaz","kris R","Geezydee","Amilcar Boscan"]
 
 print(artistas[1],artistas[-1])
 
-artistas[2] = "Endo"
-artistas.append("Jory")
+artistas[2] = "Luis Alberto Posada"
+artistas.append("Yeison Jimenez")
 
 print(artistas)
 print(len(artistas))
